@@ -30,17 +30,61 @@ Usamos la sentencia
 
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
 
-## Paso 6: Regresamos al git-bash (y verificamos que estemos dentro de la carpeta clonada, pwd)
+## ## Paso 6: Regresamos al git-bash (y verificamos que estemos dentro de la carpeta clonada, pwd)
 
-## Paso 7: Ejecutamos el comando git status
+## Paso 7: Ejecutamos los siguientes comandos en orden 
 
-Paso 8: Ejecutamos el comando git add .
+Ejecutamos el comando git status
 
-Paso 9: Ejecutamos el comando git commit -a -m "primer commit"
+Ejecutamos el comando git add .
 
-Paso 10: Ejecutamos el comando git push
+Ejecutamos el comando git commit -a -m "primer commit"
 
-Paso 11: Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
+Ejecutamos el comando git push
 
-Paso 12: Regresar al IDE Netbeans, en su máquina persona y modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
+## Paso 8: Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
+
+## Paso 9: Regresar al IDE Netbeans, en su máquina y modificamos la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
+
+Ejemplo de Java
+Manejado desde GitHub
+Versionado a través de Git
+Creado por <ubicar su usuario de github>
+
+## Paso 10: Ejecutamos los siguientes comandos en orden 
+
+Ejecutamos el comando git status
+
+Ejecutamos el comando git add .
+
+Ejecutamos el comando git commit -a -m "segundo commit"
+
+Ejecutamos el comando git push
+
+## Paso 11: Verificar que el repositorio en su cuenta de github esté actualizado.
+
+## Paso 12: Crear un nuevo proyecto con el IDE de programación Netbeans, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
+
+## Paso 13: En la clase de Java creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente al ejecutar el programa:
+
+Ejemplo dos básico de Java
+Versionado a través de Git
+Manejado desde GitHub
+Además se usar GitHubClassroom
+
+## Paso 14: Regresar al git-bash (verificar que estemos dentro de la carpeta clonada)
+
+## Paso 15: Ejecutamos los siguientes comandos en orden 
+
+Ejecutamos el comando git status
+
+Ejecutamos el comando git add .
+
+Ejecutamos el comando git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"
+
+Ejecutamos el comando git push
+
+## Paso 16: Verificar que el repositorio en su cuenta de GitHub esté actualizado.
+
+
 
