@@ -30,7 +30,7 @@ Usamos la sentencia
 
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
 
-## ## Paso 6: Regresamos al git-bash (y verificamos que estemos dentro de la carpeta clonada, pwd)
+## Paso 6: Regresamos al git-bash (y verificamos que estemos dentro de la carpeta clonada, pwd)
 
 ## Paso 7: Ejecutamos los siguientes comandos en orden 
 
